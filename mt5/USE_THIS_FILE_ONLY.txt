@@ -1,0 +1,9 @@
+Use this file only: SemiAutoBridgeEA.mq5
+
+It auto-executes Hourly Engine bridge ideas when dashboard Scanner Status is ON.
+Compile in MetaEditor, then attach to XAUUSD chart.
+Inputs:
+- BridgeBaseUrl = your Netlify URL
+- BridgeApiToken = your BRIDGE_API_KEY value
+- AutoExecute = true
+- FixedLot = 0.01 by default
